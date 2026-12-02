@@ -1,6 +1,6 @@
 [package]
 name = "embedded-graphics-glyphix"
-version = "0.5.1"
+version = "0.6.0"
 edition = "2024"
 authors = ["TESSON-MAKER"]
 description = "Bitmap font rendering for embedded-graphics with anchor and tracking support"
