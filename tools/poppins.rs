@@ -1,6 +1,6 @@
 /// This file contains the lookup table for the font characters and bitmap data.
 
-use embedded_graphics_profont::font::{Font, GlyphEntry};
+use embedded_graphics_glyphix::font::{Font, GlyphEntry};
 
 pub const POPPINS_SEMIBOLD48X58: Font = Font {
    lookup_table: &POPPINS_SEMIBOLD48X58_LOOKUP_TABLE,

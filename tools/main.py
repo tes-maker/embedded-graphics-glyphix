@@ -56,7 +56,7 @@ def main() -> None:
 
         f.write("/// This file contains the lookup table for the font characters and bitmap data.\n")
         f.write("\n")
-        f.write("use embedded_graphics_profont::font::{Font, GlyphEntry};\n\n")
+        f.write("use embedded_graphics_glyphix::font::{Font, GlyphEntry};\n\n")
 
         rust_font_name = font_name.replace("-", "_")
         rust_upper = rust_font_name.upper()

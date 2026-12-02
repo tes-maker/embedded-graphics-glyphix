@@ -115,7 +115,7 @@ where
 ///
 /// ```ignore
 /// use embedded_graphics::geometry::Point;
-/// use embedded_graphics_profont::renderer;
+/// use embedded_graphics_glyphix::renderer;
 ///
 /// // Draw text with 2-pixel spacing between characters
 /// let end_pos = renderer::draw_str(

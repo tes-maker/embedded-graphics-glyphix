@@ -1,11 +1,11 @@
 [package]
-name = "embedded-graphics-profont"
+name = "embedded-graphics-glyphix"
 version = "0.5.1"
 edition = "2024"
 authors = ["TESSON-MAKER"]
 description = "Bitmap font rendering for embedded-graphics with anchor and tracking support"
 readme = "README.md"
-repository = "https://github.com/TESSON-MAKER/embedded-graphics-profont"
+repository = "https://github.com/TESSON-MAKER/embedded-graphics-glyphix"
 license = "MIT"
 
 [dependencies]

@@ -14,7 +14,7 @@ use crate::renderer;
 /// # Examples
 ///
 /// ```ignore
-/// use embedded_graphics_profont::{Text, WithAnchor};
+/// use embedded_graphics_glyphix::{Text, WithAnchor};
 /// use embedded_graphics::geometry::{Point, AnchorPoint};
 ///
 /// let text = Text::new("Hello", Point::new(100, 100), &font, color)
@@ -97,7 +97,7 @@ pub struct GlyphEntry {
 ///
 /// ```ignore
 /// use embedded_graphics::geometry::{Point, AnchorPoint};
-/// use embedded_graphics_profont::{Text, WithAnchor};
+/// use embedded_graphics_glyphix::{Text, WithAnchor};
 ///
 /// // Simple left-aligned text
 /// let text = Text::new("Hello", Point::new(0, 0), &font, Rgb565::WHITE);
@@ -128,7 +128,7 @@ pub struct Text<'a, C> {
 /// # Examples
 ///
 /// ```ignore
-/// use embedded_graphics_profont::{Character, WithAnchor};
+/// use embedded_graphics_glyphix::{Character, WithAnchor};
 /// use embedded_graphics::geometry::{Point, AnchorPoint};
 ///
 /// let ch = Character::new('A', Point::new(10, 10), &font, color)
