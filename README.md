@@ -1,7 +1,7 @@
-# embedded-graphics-profont
+# embedded-graphics-glyphix
 <p align="left">
-  <a href="https://crates.io/crates/embedded-graphics-profont"><img src="https://img.shields.io/crates/v/embedded-graphics-profont.svg" alt="crates.io" height="20"></a>
-  <a href="https://docs.rs/embedded-graphics-profont"><img src="https://docs.rs/embedded-graphics-profont/badge.svg" alt="docs.rs" height="20"></a>
+  <a href="https://crates.io/crates/embedded-graphics-glyphix"><img src="https://img.shields.io/crates/v/embedded-graphics-glyphix.svg" alt="crates.io" height="20"></a>
+  <a href="https://docs.rs/embedded-graphics-glyphix"><img src="https://docs.rs/embedded-graphics-glyphix/badge.svg" alt="docs.rs" height="20"></a>
   <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg" alt="License" height="20"></a>
 </p>
 
@@ -17,7 +17,7 @@ use embedded_graphics::{
     pixelcolor::Rgb666,
     prelude::*,
 };
-use embedded_graphics_profont::{Text, WithAnchor};
+use embedded_graphics_glyphix::{Text, WithAnchor};
 
 mod fonts;
 use fonts::FONT;

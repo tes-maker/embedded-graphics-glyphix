@@ -1,11 +1,11 @@
 [package]
 name = "embedded-graphics-glyphix"
-version = "0.6.0"
+version = "0.6.1"
 edition = "2024"
-authors = ["TESSON-MAKER"]
+authors = ["tes-maker"]
 description = "Bitmap font rendering for embedded-graphics with anchor and tracking support"
 readme = "README.md"
-repository = "https://github.com/TESSON-MAKER/embedded-graphics-glyphix"
+repository = "https://github.com/tes-maker/embedded-graphics-glyphix"
 license = "MIT"
 
 [dependencies]
